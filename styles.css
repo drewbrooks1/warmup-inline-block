@@ -1,0 +1,31 @@
+html {
+    font-family: sans-serif;
+}
+
+.page-title {
+    font-weight: 100;
+    font-size: 25px;
+}
+
+.item {
+    font-family: Roboto;
+    background-color: #b5b5b5;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #111;
+    border-radius: 10px;
+    color:#eee;
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+}
+
+
+.roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
